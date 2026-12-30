@@ -1,0 +1,22 @@
+# Python / Environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Datasets, model checkpoints, and regenerated eval outputs
+data/
+*.pt
+*.pth
+results/summary.csv
+results/plots/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
